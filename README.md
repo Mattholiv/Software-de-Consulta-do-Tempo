@@ -1,2 +1,1 @@
-# Software-de-Consulta-do-Tempo
-Software que mostra o clima atual da cidade que o usuário pede.
+Prints do Projeto: https://drive.google.com/drive/folders/1TJxrUzlTWlw-NkAB90I82HUzEezI2hd9
